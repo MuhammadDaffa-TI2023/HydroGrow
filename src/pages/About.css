@@ -1,0 +1,353 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+
+.about-container {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    overflow-x: hidden;
+}
+
+/* Header Section */
+.about-header {
+    position: relative;
+    text-align: center;
+    padding: 6rem 2rem;
+    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 50%, #4CAF50 100%);
+    color: white;
+    margin-bottom: 4rem;
+}
+
+.about-header::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: white;
+    clip-path: polygon(0 50%, 100% 0, 100% 100%, 0% 100%);
+}
+
+.about-title {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    animation: fadeInDown 1s ease-out;
+}
+
+.about-subtitle {
+    font-size: 1.2rem;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.9;
+    animation: fadeInUp 1s ease-out 0.3s backwards;
+}
+
+/* Section Content */
+.about-section {
+    max-width: 1000px;
+    margin: 0 auto 6rem;
+    padding: 0 2rem;
+}
+
+.section-flex {
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+.section-flex.reverse {
+    flex-direction: row-reverse;
+}
+
+.text-content {
+    flex: 1;
+}
+
+.visual-content {
+    flex: 1;
+    position: relative;
+}
+
+.visual-box {
+    background: #e8f5e9;
+    border-radius: 20px;
+    padding: 3rem;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.visual-box:hover {
+    transform: translateY(-10px);
+}
+
+.visual-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    display: block;
+    animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.h2-title {
+    font-size: 2.2rem;
+    color: #2e7d32;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    position: relative;
+    display: inline-block;
+}
+
+.h2-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: #4CAF50;
+    border-radius: 2px;
+}
+
+.paragraph {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+
+/* Benefits Grid */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.benefit-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid #4CAF50;
+    transition: all 0.3s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(76, 175, 80, 0.2);
+    border-color: #4CAF50;
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.benefit-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2e7d32;
+    margin-bottom: 0.8rem;
+}
+
+.benefit-desc {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .about-header {
+        padding: 5rem 2rem;
+    }
+
+    .about-title {
+        font-size: 2.5rem;
+    }
+
+    .section-flex {
+        gap: 3rem;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .section-flex,
+    .section-flex.reverse {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .about-title {
+        font-size: 2.2rem;
+    }
+
+    .about-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .about-header {
+        padding: 4rem 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .about-header::after {
+        height: 70px;
+        bottom: -35px;
+    }
+
+    .h2-title {
+        font-size: 1.8rem;
+    }
+
+    .paragraph {
+        font-size: 1rem;
+    }
+
+    .about-section {
+        margin-bottom: 4rem;
+        padding: 0 1.5rem;
+    }
+
+    .visual-box {
+        padding: 2rem;
+    }
+
+    .visual-icon {
+        font-size: 4rem;
+    }
+
+    .benefits-grid {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-title {
+        font-size: 1.8rem;
+    }
+
+    .about-subtitle {
+        font-size: 1rem;
+    }
+
+    .about-header {
+        padding: 3rem 1rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .about-header::after {
+        height: 50px;
+        bottom: -25px;
+    }
+
+    .h2-title {
+        font-size: 1.5rem;
+    }
+
+    .paragraph {
+        font-size: 0.95rem;
+        line-height: 1.7;
+    }
+
+    .about-section {
+        margin-bottom: 3rem;
+        padding: 0 1rem;
+    }
+
+    .visual-box {
+        padding: 1.5rem;
+        border-radius: 15px;
+    }
+
+    .visual-icon {
+        font-size: 3rem;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-card {
+        padding: 1.5rem;
+    }
+
+    .benefit-icon {
+        font-size: 2rem;
+    }
+
+    .benefit-title {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-title {
+        font-size: 1.6rem;
+    }
+
+    .about-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .about-header {
+        padding: 2.5rem 0.8rem;
+    }
+
+    .h2-title {
+        font-size: 1.4rem;
+    }
+
+    .h2-title::after {
+        width: 40px;
+        height: 3px;
+    }
+
+    .about-section {
+        padding: 0 0.8rem;
+    }
+}

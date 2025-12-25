@@ -1,0 +1,567 @@
+.step-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #333;
+}
+
+.step-header {
+    text-align: center;
+    margin-bottom: 4rem;
+    padding: 3rem;
+    background: linear-gradient(135deg, #2e7d32 0%, #4CAF50 100%);
+    color: white;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(46, 125, 50, 0.2);
+}
+
+.step-header h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.step-header p {
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
+
+.step-section {
+    margin-bottom: 5rem;
+}
+
+.step-section h2 {
+    font-size: 2.2rem;
+    color: #1b5e20;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+/* Section Card Styling */
+.section-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e8f5e9;
+}
+
+.section-card.dark {
+    background: #1b5e20;
+    color: white;
+}
+
+.section-card.dark h2 {
+    color: #a5d6a7;
+}
+
+/* Tools Grid Styling */
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.tool-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid #e8f5e9;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.tool-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(46, 125, 50, 0.2);
+    border-color: #4CAF50;
+}
+
+.tool-card:hover .tool-icon {
+    animation: toolWiggle 0.5s ease;
+}
+
+@keyframes toolWiggle {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+    }
+
+    25% {
+        transform: rotate(-10deg);
+    }
+
+    75% {
+        transform: rotate(10deg);
+    }
+}
+
+.tool-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.tool-card h3 {
+    font-size: 1.15rem;
+    color: #2e7d32;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+}
+
+.tool-card p {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Systems Grid Styling */
+.systems-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.system-card {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    position: relative;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+}
+
+.system-card:hover {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-color: #4CAF50;
+    transform: translateY(-8px);
+}
+
+.card-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #ffd700;
+    color: #000;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.system-card h3 {
+    font-size: 1.4rem;
+    color: #2e7d32;
+    margin-bottom: 1rem;
+}
+
+.card-features {
+    margin-top: 1.5rem;
+    padding-left: 1.2rem;
+    color: #666;
+}
+
+.card-features li {
+    margin-bottom: 0.5rem;
+}
+
+/* Guide Steps Styling */
+.guide-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.guide-step {
+    padding: 0;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.step-image-container {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+}
+
+.step-img {
+    width: 100%;
+    height: 100%;
+    object-fit: crop;
+    transition: transform 0.5s ease;
+}
+
+.guide-step:hover .step-img {
+    transform: scale(1.1);
+}
+
+.step-info {
+    padding: 1.5rem;
+}
+
+.step-number {
+    font-size: 2rem;
+    font-weight: 900;
+    opacity: 0.2;
+    margin: 1rem 1.5rem 0.5rem;
+}
+
+.guide-step h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+/* Stages Grid Styling */
+.stages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.stage-card {
+    padding: 2rem;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    color: white;
+    text-align: center;
+}
+
+.stage-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.1);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.stage-card:hover::before {
+    opacity: 1;
+}
+
+.stage-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.stage-1 {
+    background: linear-gradient(135deg, #81c784 0%, #4caf50 100%);
+}
+
+.stage-2 {
+    background: linear-gradient(135deg, #66bb6a 0%, #388e3c 100%);
+}
+
+.stage-3 {
+    background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
+}
+
+.stage-4 {
+    background: linear-gradient(135deg, #43a047 0%, #1b5e20 100%);
+}
+
+.stage-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+    animation: stagePulse 2s ease-in-out infinite;
+}
+
+@keyframes stagePulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.stage-week {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+}
+
+.stage-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.stage-card p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.stage-tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    backdrop-filter: blur(5px);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .step-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .step-header p {
+        font-size: 1.1rem;
+    }
+
+    .step-section h2 {
+        font-size: 2rem;
+    }
+
+    .tools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .step-page {
+        padding: 1.5rem 4%;
+    }
+
+    .step-header {
+        padding: 2.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .step-header h1 {
+        font-size: 2rem;
+    }
+
+    .step-header p {
+        font-size: 1rem;
+    }
+
+    .step-section {
+        margin-bottom: 3.5rem;
+    }
+
+    .step-section h2 {
+        font-size: 1.7rem;
+    }
+
+    .section-card {
+        padding: 1.5rem;
+    }
+
+    .stage-card {
+        padding: 1.5rem;
+    }
+
+    .guide-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .system-card {
+        padding: 2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .step-page {
+        padding: 1rem 3%;
+    }
+
+    .step-header {
+        padding: 2rem 1.5rem;
+        border-radius: 18px;
+    }
+
+    .step-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .step-header p {
+        font-size: 0.95rem;
+    }
+
+    .step-section h2 {
+        font-size: 1.5rem;
+    }
+
+    .tools-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tool-card {
+        padding: 1.5rem;
+    }
+
+    .tool-icon {
+        font-size: 2.5rem;
+    }
+
+    .tool-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .guide-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .step-image-container {
+        height: 160px;
+    }
+
+    .stages-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stage-icon {
+        font-size: 3rem;
+    }
+
+    .stage-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .systems-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .system-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .step-header {
+        padding: 1.5rem 1rem;
+        margin-bottom: 2rem;
+    }
+
+    .step-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .step-section {
+        margin-bottom: 2.5rem;
+    }
+
+    .step-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .section-card {
+        padding: 1.2rem;
+        border-radius: 15px;
+    }
+
+    .tool-card {
+        padding: 1.2rem;
+        border-radius: 15px;
+    }
+
+    .tool-icon {
+        font-size: 2rem;
+    }
+
+    .tool-card h3 {
+        font-size: 1rem;
+    }
+
+    .tool-card p {
+        font-size: 0.85rem;
+    }
+
+    .step-image-container {
+        height: 140px;
+    }
+
+    .step-info {
+        padding: 1rem;
+    }
+
+    .step-number {
+        font-size: 1.5rem;
+        margin: 0.8rem 1rem 0.3rem;
+    }
+
+    .guide-step h3 {
+        font-size: 1rem;
+    }
+
+    .stage-card {
+        padding: 1.2rem;
+        border-radius: 15px;
+    }
+
+    .stage-icon {
+        font-size: 2.5rem;
+    }
+
+    .stage-week {
+        font-size: 0.75rem;
+    }
+
+    .stage-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .stage-card p {
+        font-size: 0.9rem;
+    }
+
+    .system-card {
+        padding: 1.2rem;
+        border-radius: 15px;
+    }
+
+    .system-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .card-features {
+        font-size: 0.9rem;
+    }
+
+    .card-badge {
+        top: 15px;
+        right: 15px;
+        font-size: 0.7rem;
+        padding: 3px 10px;
+    }
+}

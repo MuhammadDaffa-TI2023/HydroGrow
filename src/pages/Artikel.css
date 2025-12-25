@@ -1,0 +1,640 @@
+.artikel-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.artikel-header {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #1b5e20 0%, #4CAF50 50%, #81c784 100%);
+    color: white;
+    border-radius: 24px;
+    margin-bottom: 4rem;
+    box-shadow: 0 15px 40px rgba(27, 94, 32, 0.25);
+}
+
+.artikel-header h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.artikel-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.artikel-section {
+    margin-bottom: 5rem;
+}
+
+.artikel-section h2 {
+    font-size: 2rem;
+    color: #1b5e20;
+    margin-bottom: 2rem;
+    font-weight: 700;
+}
+
+/* News Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.news-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid #e8f5e9;
+    transition: all 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(46, 125, 50, 0.15);
+}
+
+.news-card img {
+    transition: transform 0.5s ease;
+}
+
+.news-card:hover img {
+    transform: scale(1.05);
+}
+
+.news-card.featured {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.news-card.featured img {
+    height: 100%;
+}
+
+.news-content {
+    padding: 1.5rem;
+}
+
+.news-tag {
+    display: inline-block;
+    background: #4CAF50;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+}
+
+.news-card h3 {
+    font-size: 1.25rem;
+    color: #1b5e20;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.news-card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.news-date {
+    color: #999;
+    font-size: 0.85rem;
+}
+
+/* Trend Section Styling */
+.trend-section {
+    background: linear-gradient(135deg, #f8faf8 0%, #e8f5e9 100%);
+    padding: 4rem 2rem;
+    margin-left: -5%;
+    margin-right: -5%;
+    border-radius: 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #1b5e20;
+    margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+    color: #666;
+    font-size: 1.1rem;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Trend Grid */
+.trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.trend-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background: white;
+    border-radius: 24px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(76, 175, 80, 0.1);
+    overflow: hidden;
+}
+
+.trend-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #4CAF50, #81c784);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.trend-card:hover::before {
+    transform: scaleX(1);
+}
+
+.trend-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(76, 175, 80, 0.2);
+}
+
+.trend-card.trend-featured {
+    background: linear-gradient(135deg, #1b5e20 0%, #2e7d32 100%);
+    color: white;
+}
+
+.trend-card.trend-featured::before {
+    background: linear-gradient(90deg, #ffd700, #ffeb3b);
+}
+
+.trend-card.trend-featured .trend-info h3 {
+    color: white;
+}
+
+.trend-card.trend-featured .trend-info p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.trend-card.trend-featured .trend-number {
+    color: rgba(255, 255, 255, 0.15);
+}
+
+/* Trend Badge */
+.trend-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ff6b6b, #ee5a5a);
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+    z-index: 10;
+}
+
+.trend-badge.trending {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+}
+
+.trend-badge.new {
+    background: linear-gradient(135deg, #9c27b0, #7b1fa2);
+    box-shadow: 0 4px 15px rgba(156, 39, 176, 0.4);
+}
+
+.trend-badge.future {
+    background: linear-gradient(135deg, #2196f3, #1976d2);
+    box-shadow: 0 4px 15px rgba(33, 150, 243, 0.4);
+}
+
+/* Trend Icon Wrapper */
+.trend-icon-wrapper {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(76, 175, 80, 0.15);
+}
+
+.trend-card.trend-featured .trend-icon-wrapper {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.trend-card:hover .trend-icon-wrapper {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 10px 30px rgba(76, 175, 80, 0.3);
+}
+
+.trend-icon {
+    font-size: 2.5rem;
+}
+
+.trend-number {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 5rem;
+    font-weight: 900;
+    color: rgba(76, 175, 80, 0.08);
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.trend-card:hover .trend-number {
+    transform: scale(1.1);
+    color: rgba(76, 175, 80, 0.15);
+}
+
+.trend-info {
+    flex: 1;
+    position: relative;
+    z-index: 5;
+}
+
+.trend-info h3 {
+    font-size: 1.5rem;
+    color: #1b5e20;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+}
+
+.trend-info p {
+    color: #555;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+}
+
+/* Trend Tags */
+.trend-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.trend-tags .tag {
+    padding: 6px 12px;
+    background: rgba(76, 175, 80, 0.1);
+    color: #2e7d32;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.trend-card.trend-featured .trend-tags .tag {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.trend-tags .tag:hover {
+    background: #4CAF50;
+    color: white;
+    transform: scale(1.05);
+}
+
+.trend-card.trend-featured .trend-tags .tag:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Tips Grid */
+.tips-section {
+    background: #1b5e20;
+    margin-left: -5%;
+    margin-right: -5%;
+    padding: 4rem 5%;
+    border-radius: 0;
+}
+
+.tips-section h2 {
+    color: #a5d6a7;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.tip-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.tip-card:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tip-card:hover .tip-icon {
+    animation: tipBounce 0.6s ease;
+}
+
+@keyframes tipBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.tip-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.tip-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.tip-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .artikel-header h1 {
+        font-size: 2.5rem;
+    }
+
+    .artikel-header p {
+        font-size: 1.1rem;
+    }
+
+    .artikel-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .trend-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trend-section {
+        padding: 3rem 1.5rem;
+    }
+
+    .section-header h2 {
+        font-size: 2rem;
+    }
+
+    .trend-card {
+        padding: 1.5rem;
+    }
+
+    .trend-icon-wrapper {
+        width: 70px;
+        height: 70px;
+    }
+
+    .trend-number {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .artikel-page {
+        padding: 1.5rem 4%;
+    }
+
+    .artikel-header {
+        padding: 3rem 1.5rem;
+        margin-bottom: 3rem;
+        border-radius: 20px;
+    }
+
+    .artikel-header h1 {
+        font-size: 2rem;
+    }
+
+    .artikel-header p {
+        font-size: 1rem;
+    }
+
+    .artikel-section {
+        margin-bottom: 3rem;
+    }
+
+    .artikel-section h2 {
+        font-size: 1.6rem;
+    }
+
+    .news-card.featured {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card.featured img {
+        height: 200px;
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trend-card {
+        padding: 1.5rem;
+    }
+
+    .trend-number {
+        font-size: 2.5rem;
+    }
+
+    .trend-info h3 {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .artikel-header {
+        padding: 2.5rem 1rem;
+        border-radius: 16px;
+    }
+
+    .artikel-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .artikel-header p {
+        font-size: 0.95rem;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card img {
+        height: 180px;
+    }
+
+    .news-content {
+        padding: 1.2rem;
+    }
+
+    .news-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tip-card {
+        padding: 1.5rem;
+    }
+
+    .tips-section {
+        padding: 3rem 4%;
+    }
+
+    .trends-section h2,
+    .tips-section h2 {
+        font-size: 1.5rem;
+    }
+
+    /* Trend responsive for 600px */
+    .trend-section {
+        padding: 2.5rem 1rem;
+    }
+
+    .section-header h2 {
+        font-size: 1.7rem;
+    }
+
+    .section-subtitle {
+        font-size: 0.95rem;
+    }
+
+    .trend-icon-wrapper {
+        width: 60px;
+        height: 60px;
+    }
+
+    .trend-icon {
+        font-size: 2rem;
+    }
+
+    .trend-number {
+        font-size: 3rem;
+    }
+
+    .trend-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .trend-info p {
+        font-size: 0.9rem;
+    }
+
+    .trend-tags .tag {
+        font-size: 0.7rem;
+        padding: 4px 10px;
+    }
+
+    .trend-badge {
+        font-size: 0.65rem;
+        padding: 4px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .artikel-page {
+        padding: 1rem 3%;
+    }
+
+    .artikel-header {
+        padding: 2rem 0.8rem;
+        margin-bottom: 2rem;
+    }
+
+    .artikel-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .news-card img {
+        height: 150px;
+    }
+
+    .news-content {
+        padding: 1rem;
+    }
+
+    .news-tag {
+        font-size: 0.7rem;
+        padding: 3px 10px;
+    }
+
+    .news-card h3 {
+        font-size: 1rem;
+    }
+
+    .news-card p {
+        font-size: 0.9rem;
+    }
+
+    .trend-card {
+        padding: 1.2rem;
+        gap: 1rem;
+    }
+
+    .trend-number {
+        font-size: 2rem;
+    }
+
+    .tip-card {
+        padding: 1.2rem;
+    }
+
+    .tip-icon {
+        font-size: 2rem;
+    }
+}
